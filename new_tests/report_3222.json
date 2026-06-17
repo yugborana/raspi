@@ -1,0 +1,27 @@
+{
+  "file": "github_issue_3222_crash.txt",
+  "analyzed_at": "2026-06-13T17:08:27.064164",
+  "summary": {
+    "total_anomalies": 23,
+    "critical": 1,
+    "warnings": 22,
+    "boot_result": "DEGRADED (kernel errors detected)",
+    "bootargs": null
+  },
+  "critical_issues": [
+    {
+      "line": 23,
+      "phase": "Kernel",
+      "reason": "Kernel Oops",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic due to Page Fault\nResolution: Run the command `sudo apt update && sudo apt full-upgrade` to ensure all packages are up-to-date, then modify the `/boot/config.txt` file by adding the line `disable_overscan=1` and reboot the system using `sudo reboot` to apply the changes.\nSource: AI Analysis (Groq)"
+    }
+  ],
+  "warnings_summary": [],
+  "lstm_summary": null,
+  "models_used": [
+    "LSTM",
+    "RULE_KERNEL"
+  ],
+  "detection_time_seconds": 0.035
+}

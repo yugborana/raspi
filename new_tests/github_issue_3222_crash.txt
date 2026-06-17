@@ -1,0 +1,36 @@
+[  402.108994] Unable to handle kernel paging request at virtual address 0000000800000022
+[  402.108999] Mem abort info:
+[  402.109001]   ESR = 0x96000005
+[  402.109004]   Exception class = DABT (current EL), IL = 32 bits
+[  402.109006]   SET = 0, FnV = 0
+[  402.109008]   EA = 0, S1PTW = 0
+[  402.109009] Data abort info:
+[  402.109011]   ISV = 0, ISS = 0x00000005
+[  402.109012]   CM = 0, WnR = 0
+[  402.109017] user pgtable: 4k pages, 39-bit VAs, pgdp = 000000005f5d0f95
+[  402.109019] [0000000800000022] pgd=0000000000000000, pud=0000000000000000
+[  402.109025] Internal error: Oops: 96000005 [#1] PREEMPT SMP
+[  402.114597] Modules linked in: nfsd xt_nat xt_tcpudp veth ipt_MASQUERADE nf_conntrack_netlink nfnetlink iptable_nat nf_nat_ipv4 xt_addrtype iptable_filter ip_tables xt_conntrack x_tables nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 br_netfilter bridge stp llc overlay brcmfmac vc4 bcm2835_codec(C) bcm2835_v4l2(C) cfg80211 v4l2_mem2mem drm_kms_helper videobuf2_dma_contig brcmutil cec v3d videobuf2_vmalloc videobuf2_memops v4l2_common videobuf2_v4l2 syscopyarea sysfillrect videobuf2_common gpu_sched sysimgblt videodev fb_sys_fops drm media drm_panel_orientation_quirks fixed
+[  402.133956] Unable to handle kernel paging request at virtual address 000000080000000a
+[  402.165658] Process emerge (pid: 4270, stack limit = 0x00000000bc91f879)
+[  402.173571] Mem abort info:
+[  402.180257] CPU: 3 PID: 4270 Comm: emerge Tainted: G         C        4.19.71-yrzr+ #40
+[  402.180259] Hardware name: Raspberry Pi 4 Model B Rev 1.1 (DT)
+[  402.183041]   ESR = 0x96000005
+[  402.191035] pstate: 60000005 (nZCv daif -PAN -UAO)
+[  402.191046] pc : anon_vma_interval_tree_insert+0x44/0xb0
+[  402.196859]   Exception class = DABT (current EL), IL = 32 bits
+[  402.199902] lr : anon_vma_fork+0x108/0x180
+[  402.199904] sp : ffffff8010d9bc50
+[  402.204684]   SET = 0, FnV = 0
+[  402.209982] x29: ffffff8010d9bc50 x28: 0000000000000001 
+[  402.215893]   EA = 0, S1PTW = 0
+[  402.223284] Data abort info:
+[  402.226326] x27: ffffffc05b1c6280 
+[  402.231628]   ISV = 0, ISS = 0x00000005
+[  402.234757] x26: ffffff8008c9ec48 
+[  402.237627]   CM = 0, WnR = 0
+~  cat /etc/gentoo-release
+Gentoo Base System release 2.6
+~ uname -a
+Linux rpi4 4.19.71-yrzr+ #40 SMP PREEMPT Mon Sep 9 21:55:52 HKT 2019 aarch64 GNU/Linux

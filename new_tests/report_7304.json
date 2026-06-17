@@ -1,0 +1,41 @@
+{
+  "file": "github_issue_7304_crash.txt",
+  "analyzed_at": "2026-06-13T17:06:55.674328",
+  "summary": {
+    "total_anomalies": 48,
+    "critical": 3,
+    "warnings": 45,
+    "boot_result": "DEGRADED (kernel errors detected)",
+    "bootargs": null
+  },
+  "critical_issues": [
+    {
+      "line": 18,
+      "phase": "Kernel",
+      "reason": "Kernel Oops",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic due to Memory Corruption\nResolution: Run `sudo apt update && sudo apt full-upgrade` to ensure the system is up-to-date, then modify the `/etc/sysctl.conf` file by adding `vm.swappiness=10` to reduce memory swapping, and finally reboot the system with `sudo reboot` to apply the changes.\nSource: AI Analysis (Groq)"
+    },
+    {
+      "line": 55,
+      "phase": "Kernel",
+      "reason": "Kernel Panic / Crash",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic\nResolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.\nSource: Knowledge Base (HIGH confidence)"
+    },
+    {
+      "line": 61,
+      "phase": "Kernel",
+      "reason": "Kernel Panic / Crash",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic\nResolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.\nSource: Knowledge Base (HIGH confidence)"
+    }
+  ],
+  "warnings_summary": [],
+  "lstm_summary": null,
+  "models_used": [
+    "LSTM",
+    "RULE_KERNEL"
+  ],
+  "detection_time_seconds": 0.044
+}

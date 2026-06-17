@@ -1,0 +1,41 @@
+{
+  "file": "github_issue_1567_crash.txt",
+  "analyzed_at": "2026-06-13T17:08:21.336805",
+  "summary": {
+    "total_anomalies": 58,
+    "critical": 3,
+    "warnings": 55,
+    "boot_result": "DEGRADED (kernel errors detected)",
+    "bootargs": null
+  },
+  "critical_issues": [
+    {
+      "line": 4,
+      "phase": "Kernel",
+      "reason": "Kernel Oops",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic due to Data Abort Handler Error\nResolution: Run 'sudo apt-get update && sudo apt-get install --reinstall linux-image-4.4.11-v7+' and then edit /boot/config.txt to add 'disable_overscan=1' and reboot with 'sudo reboot' to potentially resolve the issue, or try 'sudo rpi-update' to update the firmware and kernel.\nSource: AI Analysis (Groq)"
+    },
+    {
+      "line": 33,
+      "phase": "Kernel",
+      "reason": "Kernel Panic / Crash",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic\nResolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.\nSource: Knowledge Base (HIGH confidence)"
+    },
+    {
+      "line": 69,
+      "phase": "Kernel",
+      "reason": "Kernel Panic / Crash",
+      "model": "RULE_KERNEL",
+      "resolution": "Type: Kernel Panic\nResolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.\nSource: Knowledge Base (HIGH confidence)"
+    }
+  ],
+  "warnings_summary": [],
+  "lstm_summary": null,
+  "models_used": [
+    "RULE_KERNEL",
+    "LSTM"
+  ],
+  "detection_time_seconds": 0.043
+}

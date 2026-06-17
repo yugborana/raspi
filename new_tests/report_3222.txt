@@ -1,0 +1,29 @@
+
+=================================================================
+  BOOT LOG ANALYSIS REPORT
+=================================================================
+  File:       github_issue_3222_crash.txt
+  Analyzed:   2026-06-13T17:08:27
+  Boot Args:  Not found
+=================================================================
+
+  SUMMARY
+  .......................................................
+  Boot Result:       DEGRADED (kernel errors detected)
+  Total Anomalies:   23
+  Critical Issues:   1
+  Warnings:          22
+  Models Used:       LSTM, RULE_KERNEL
+
+  =======================================================
+  CRITICAL ISSUES
+  =======================================================
+
+  1. [Kernel] Line 23
+     Kernel Oops
+     >> Type: Kernel Panic due to Page Fault
+     >> Resolution: Run the command `sudo apt update && sudo apt full-upgrade` to ensure all packages are up-to-date, then modify the `/boot/config.txt` file by adding the line `disable_overscan=1` and reboot the system using `sudo reboot` to apply the changes.
+     >> Source: AI Analysis (Groq)
+
+=================================================================
+

@@ -1,0 +1,802 @@
+filename,is_dmesg_log,has_fatal_error,error_types,line_count
+github_issue_1039_log0.txt,True,False,,80
+github_issue_1045_log0.txt,True,True,Kernel BUG; Kernel Oops,21
+github_issue_1045_log2.txt,True,True,Kernel BUG; Kernel Oops,375
+github_issue_1045_log3.txt,False,False,,26
+github_issue_1045_log4.txt,True,False,,275
+github_issue_1045_log5.txt,True,True,Kernel BUG; Kernel Oops,70
+github_issue_1056_log1.txt,True,False,,104
+github_issue_1056_log8.txt,False,False,,202
+github_issue_1083_log0.txt,False,False,,34
+github_issue_1096_log1.txt,True,True,Kernel Exception; Kernel Oops,1292
+github_issue_1099_log3.txt,False,False,,5
+github_issue_1118_log0.txt,True,True,Kernel BUG; Kernel Oops,199
+github_issue_1123_log0.txt,True,False,,15
+github_issue_1129_log1.txt,True,False,,14
+github_issue_112_log0.txt,False,False,,11
+github_issue_1135_log3.txt,True,False,,32
+github_issue_1135_log4.txt,True,False,,22
+github_issue_1135_log8.txt,True,False,,28
+github_issue_1137_log0.txt,True,False,,318
+github_issue_114_log1.txt,False,False,,230
+github_issue_1150_log0.txt,True,False,,34
+github_issue_1153_log1.txt,True,False,,148
+github_issue_1154_log2.txt,True,False,,1632
+github_issue_1155_log0.txt,False,False,,96
+github_issue_1155_log2.txt,True,False,,322
+github_issue_1155_log4.txt,False,False,,96
+github_issue_115_log0.txt,False,False,,7
+github_issue_115_log1.txt,False,False,,625
+github_issue_1160_log2.txt,True,False,,1632
+github_issue_1184_log0.txt,True,False,,14
+github_issue_119_log0.txt,False,False,,38
+github_issue_119_log1.txt,False,False,,36
+github_issue_1201_log0.txt,False,False,,444
+github_issue_1201_log1.txt,True,False,,3536
+github_issue_1205_log0.txt,True,False,,11
+github_issue_1205_log1.txt,True,False,,33
+github_issue_121_log0.txt,True,True,Kernel Exception; Kernel Oops,310
+github_issue_1221_log0.txt,False,False,,240
+github_issue_1221_log1.txt,False,False,,232
+github_issue_1234_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,683
+github_issue_1239_log5.txt,True,False,,42
+github_issue_1242_log1.txt,True,False,,1166
+github_issue_1244_log0.txt,True,False,,16
+github_issue_1244_log1.txt,True,False,,48
+github_issue_1248_log0.txt,True,False,,14
+github_issue_1248_log1.txt,True,False,,14
+github_issue_1253_log3.txt,True,True,Kernel Exception; Kernel Oops; RCU Stall,177
+github_issue_1256_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,24
+github_issue_1256_log1.txt,True,False,,1278
+github_issue_1259_log3.txt,False,False,,10
+github_issue_1273_log1.txt,True,False,,24
+github_issue_1284_log0.txt,True,False,,1314
+github_issue_1287_log0.txt,True,False,,7
+github_issue_1287_log1.txt,False,False,,35
+github_issue_1289_log0.txt,True,False,,22
+github_issue_1289_log1.txt,True,False,,138
+github_issue_1302_log2.txt,True,False,,13
+github_issue_1306_log0.txt,False,False,,76
+github_issue_1317_log0.txt,True,False,,246
+github_issue_1338_log0.txt,True,False,,60
+github_issue_1350_log0.txt,True,False,,584
+github_issue_1364_log0.txt,True,False,,64
+github_issue_13650_log2.txt,False,False,,75
+github_issue_1385_log1.txt,False,False,,258
+github_issue_1385_log2.txt,False,False,,46
+github_issue_1385_log3.txt,False,False,,92
+github_issue_1394_log0.txt,True,True,Kernel Panic; Kernel Panic (not syncing),120
+github_issue_1394_log3.txt,True,True,Kernel Panic; Kernel Panic (not syncing),482
+github_issue_1399_log4.txt,True,False,,62
+github_issue_1399_log5.txt,True,False,,20
+github_issue_13_log0.txt,False,False,,56
+github_issue_13_log1.txt,False,False,,100
+github_issue_13_log3.txt,True,False,,38
+github_issue_1403_log1.txt,True,False,,44
+github_issue_1410_log1.txt,True,False,,1046
+github_issue_1413_log0.txt,False,False,,32
+github_issue_1413_log1.txt,False,False,,19
+github_issue_1421_log0.txt,False,False,,26
+github_issue_1439_log2.txt,True,False,,1720
+github_issue_1442_log2.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference; RCU Stall,512
+github_issue_1445_log0.txt,False,False,,7
+github_issue_1446_log2.txt,False,False,,8
+github_issue_1447_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,47
+github_issue_1467_log2.txt,True,False,,1588
+github_issue_1479_log1.txt,True,False,,1044
+github_issue_1481_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,271
+github_issue_1498_log0.txt,True,False,,28
+github_issue_14_log1.txt,True,False,,79
+github_issue_1507_log0.txt,False,True,Kernel Oops,11
+github_issue_1507_log3.txt,True,False,,16
+github_issue_1509_log2.txt,False,False,,92
+github_issue_1516_log0.txt,True,False,,1224
+github_issue_1518_log1.txt,False,False,,2408
+github_issue_1518_log2.txt,True,False,,1702
+github_issue_1518_log3.txt,False,False,,24
+github_issue_1532_log3.txt,True,False,,1106
+github_issue_1546_log0.txt,True,False,,1272
+github_issue_1548_log0.txt,True,False,,18
+github_issue_1551_log1.txt,True,False,,1152
+github_issue_1559_log1.txt,True,False,,1190
+github_issue_1560_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,150
+github_issue_1563_log0.txt,True,False,,1168
+github_issue_1567_log1.txt,True,True,Kernel Oops; Kernel Panic; Kernel Panic (not syncing),67
+github_issue_1581_log0.txt,False,True,Kernel Exception; Kernel Panic,114
+github_issue_1600_log1.txt,True,False,,172
+github_issue_1627_log0.txt,True,False,,202
+github_issue_163_log0.txt,True,True,Kernel BUG; Kernel Oops,100
+github_issue_1641_log0.txt,True,False,,13
+github_issue_1641_log1.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),202
+github_issue_1642_log0.txt,True,True,Kernel Panic; Kernel Panic (not syncing),708
+github_issue_1644_log0.txt,True,True,Kernel Exception; Kernel Oops,118
+github_issue_16480_log4.txt,False,False,,6
+github_issue_1648_log0.txt,True,False,,84
+github_issue_1651_log1.txt,False,False,,222
+github_issue_1672_log0.txt,True,False,,14
+github_issue_1682_log0.txt,False,False,,40
+github_issue_1682_log1.txt,True,False,,368
+github_issue_1682_log2.txt,False,False,,360
+github_issue_1718_log0.txt,False,False,,12
+github_issue_1719_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,504
+github_issue_1739_log0.txt,True,False,,1140
+github_issue_1763_log6.txt,False,False,,198
+github_issue_1763_log7.txt,True,False,,794
+github_issue_1774_log0.txt,True,False,,44
+github_issue_1774_log1.txt,False,False,,8
+github_issue_1774_log2.txt,True,False,,86
+github_issue_1774_log3.txt,False,False,,12
+github_issue_1777_log1.txt,True,True,RCU Stall,2374
+github_issue_1779_log0.txt,False,False,,30
+github_issue_1792_log0.txt,False,False,,24
+github_issue_1792_log1.txt,False,False,,40
+github_issue_1809_log1.txt,False,False,,72
+github_issue_1809_log2.txt,False,False,,64
+github_issue_1822_log6.txt,True,False,,34
+github_issue_1826_log1.txt,False,False,,240
+github_issue_1826_log2.txt,True,False,,2388
+github_issue_1828_log0.txt,True,False,,242
+github_issue_1833_log1.txt,False,False,,8
+github_issue_1852_log1.txt,True,False,,1335
+github_issue_1868_log0.txt,True,False,,24
+github_issue_1880_log0.txt,True,False,,16
+github_issue_1888_log1.txt,False,True,Kernel Exception; Kernel Oops,292
+github_issue_1911_log1.txt,True,False,,68
+github_issue_1913_log0.txt,True,False,,170
+github_issue_192_log0.txt,True,False,,20
+github_issue_192_log1.txt,False,False,,32
+github_issue_1937_log0.txt,False,False,,22
+github_issue_1944_log0.txt,True,False,,10
+github_issue_1958_log0.txt,False,True,Kernel Panic; Kernel Panic (not syncing),14
+github_issue_196_log2.txt,False,False,,15
+github_issue_1993_log1.txt,True,False,,10
+github_issue_1993_log2.txt,False,False,,22
+github_issue_1997_log0.txt,True,False,,24
+github_issue_1997_log2.txt,True,False,,32
+github_issue_1998_log2.txt,True,False,,18
+github_issue_1_log1.txt,False,False,,12
+github_issue_201_log0.txt,False,False,,20
+github_issue_2029_log0.txt,True,False,,7
+github_issue_2033_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,120
+github_issue_2039_log0.txt,True,False,,454
+github_issue_2049_log2.txt,True,False,,1211
+github_issue_2094_log0.txt,False,False,,1569
+github_issue_2096_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,68
+github_issue_2097_log2.txt,True,False,,338
+github_issue_21123_log0.txt,True,False,,425
+github_issue_21123_log1.txt,True,False,,424
+github_issue_2124_log0.txt,True,False,,130
+github_issue_2124_log2.txt,True,False,,948
+github_issue_2136_log2.txt,True,False,,106
+github_issue_2139_log0.txt,True,False,,550
+github_issue_2139_log1.txt,False,False,,1744
+github_issue_217_log0.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,49
+github_issue_217_log2.txt,True,False,,82
+github_issue_217_log3.txt,True,True,Kernel Exception; Kernel Oops,54
+github_issue_219_log0.txt,False,False,,78
+github_issue_219_log1.txt,False,False,,294
+github_issue_2200_log0.txt,True,False,,774
+github_issue_2217_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,778
+github_issue_2228_log0.txt,False,False,,19
+github_issue_2228_log3.txt,False,False,,4
+github_issue_2274_log0.txt,True,False,,14
+github_issue_228_log7.txt,True,False,,533
+github_issue_229_log0.txt,True,False,,39
+github_issue_229_log1.txt,True,False,,43
+github_issue_2330_log0.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,472
+github_issue_2381_log0.txt,False,False,,150
+github_issue_2408_log0.txt,True,False,,100
+github_issue_2414_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,388
+github_issue_2447_log0.txt,True,False,,26
+github_issue_2457_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,92
+github_issue_246_log0.txt,True,True,Kernel Exception; Kernel Oops,3770
+github_issue_2482_log0.txt,True,False,,368
+github_issue_2484_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,110
+github_issue_249_log1.txt,True,False,,9
+github_issue_2521_log1.txt,True,False,,102
+github_issue_2526_log0.txt,False,False,,68
+github_issue_2526_log1.txt,True,False,,36
+github_issue_2529_log2.txt,False,False,,76
+github_issue_2529_log5.txt,False,False,,300
+github_issue_2533_log2.txt,True,False,,594
+github_issue_2533_log4.txt,True,False,,352
+github_issue_253_log0.txt,True,False,,14
+github_issue_2544_log0.txt,False,False,,12
+github_issue_2551_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference; RCU Stall,502
+github_issue_2574_log1.txt,True,False,,42
+github_issue_2574_log3.txt,True,False,,34
+github_issue_2574_log4.txt,True,False,,32
+github_issue_2574_log5.txt,True,False,,14
+github_issue_2574_log7.txt,True,False,,34
+github_issue_2595_log0.txt,False,False,,10
+github_issue_2615_log0.txt,True,True,Kernel Exception; Kernel Oops,108
+github_issue_2615_log1.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),284
+github_issue_2655_log0.txt,True,False,,712
+github_issue_267_log0.txt,True,False,,331
+github_issue_2681_log0.txt,True,False,,22
+github_issue_268_log0.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,476
+github_issue_2692_log0.txt,True,False,,24
+github_issue_2692_log1.txt,True,False,,16
+github_issue_2692_log2.txt,True,False,,24
+github_issue_2692_log3.txt,True,False,,16
+github_issue_2700_log1.txt,False,False,,27
+github_issue_2713_log0.txt,True,False,,64
+github_issue_2714_log0.txt,True,False,,14
+github_issue_2714_log6.txt,True,False,,630
+github_issue_2734_log0.txt,True,False,,36
+github_issue_2734_log1.txt,True,False,,202
+github_issue_273_log1.txt,True,False,,35
+github_issue_2788_log1.txt,False,False,,88
+github_issue_2798_log0.txt,True,False,,300
+github_issue_2813_log0.txt,True,False,,32
+github_issue_2813_log1.txt,True,False,,32
+github_issue_2813_log2.txt,True,True,Filesystem Error,16
+github_issue_2821_log0.txt,True,False,,2246
+github_issue_2831_log3.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,90
+github_issue_2847_log0.txt,True,False,,52
+github_issue_2847_log1.txt,True,False,,98
+github_issue_2854_log0.txt,True,True,Kernel Panic; Kernel Panic (not syncing),304
+github_issue_2858_log0.txt,True,False,,50
+github_issue_2882_log2.txt,False,False,,78
+github_issue_2885_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,118
+github_issue_28872_log0.txt,False,False,,22
+github_issue_2894_log2.txt,True,False,,44
+github_issue_2898_log1.txt,True,False,,43
+github_issue_289_log0.txt,False,True,Kernel Oops,174
+github_issue_289_log2.txt,True,False,,56
+github_issue_2910_log2.txt,True,False,,94
+github_issue_2952_log1.txt,True,False,,540
+github_issue_2971_log4.txt,True,False,,506
+github_issue_3007_log2.txt,True,False,,548
+github_issue_3014_log0.txt,True,False,,16
+github_issue_3014_log5.txt,True,False,,22
+github_issue_3057_log0.txt,True,False,,20
+github_issue_305_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,44
+github_issue_3074_log0.txt,True,False,,54
+github_issue_3074_log1.txt,False,False,,36
+github_issue_3093_log0.txt,True,False,,88
+github_issue_3102_log2.txt,True,False,,28
+github_issue_3114_log0.txt,True,False,,10
+github_issue_3114_log1.txt,True,False,,472
+github_issue_3114_log2.txt,True,False,,68
+github_issue_3114_log3.txt,True,False,,68
+github_issue_3120_log0.txt,True,False,,92
+github_issue_3168_log1.txt,True,False,,201
+github_issue_3184_log0.txt,False,False,,24
+github_issue_3188_log0.txt,True,False,,8
+github_issue_3188_log3.txt,True,False,,667
+github_issue_3221_log0.txt,True,False,,12
+github_issue_3221_log3.txt,True,False,,12
+github_issue_3222_log0.txt,True,True,Kernel Exception; Kernel Oops,64
+github_issue_3228_log1.txt,False,False,,201
+github_issue_3229_log1.txt,False,False,,202
+github_issue_3233_log2.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,96
+github_issue_3240_log2.txt,True,False,,74
+github_issue_3240_log3.txt,True,False,,31
+github_issue_3242_log0.txt,False,True,Kernel Exception; Kernel Oops,2864
+github_issue_3251_log1.txt,True,False,,14
+github_issue_3256_log0.txt,True,False,,94
+github_issue_3260_log1.txt,True,False,,30
+github_issue_3260_log2.txt,True,False,,40
+github_issue_3302_log0.txt,True,False,,22
+github_issue_3306_log0.txt,False,False,,10
+github_issue_330_log1.txt,True,False,,73
+github_issue_3312_log0.txt,True,False,,8
+github_issue_3312_log1.txt,True,False,,8
+github_issue_3334_log0.txt,True,False,,26
+github_issue_3334_log1.txt,True,False,,12
+github_issue_3335_log1.txt,False,False,,202
+github_issue_3335_log2.txt,True,False,,36
+github_issue_3335_log3.txt,True,False,,44
+github_issue_3390_log1.txt,False,False,,38
+github_issue_3390_log2.txt,True,False,,86
+github_issue_3390_log3.txt,False,False,,280
+github_issue_3404_log6.txt,True,False,,86
+github_issue_3406_log1.txt,True,False,,84
+github_issue_3416_log0.txt,True,True,Kernel BUG; Kernel Oops,222
+github_issue_341_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,88
+github_issue_3430_log2.txt,True,False,,120
+github_issue_3430_log3.txt,True,False,,72
+github_issue_343_log0.txt,False,False,,78
+github_issue_3442_log1.txt,False,False,,202
+github_issue_3443_log0.txt,True,False,,104
+github_issue_3443_log4.txt,True,False,,48
+github_issue_345_log0.txt,True,False,,952
+github_issue_347_log0.txt,True,False,,28
+github_issue_3484_log0.txt,False,False,,56
+github_issue_3489_log1.txt,True,True,Kernel Exception; NULL Pointer Dereference,24
+github_issue_3501_log0.txt,True,False,,66
+github_issue_3519_log4.txt,True,False,,66
+github_issue_3519_log5.txt,True,False,,214
+github_issue_3524_log1.txt,True,False,,760
+github_issue_3530_log0.txt,True,True,Kernel BUG; Kernel Oops,112
+github_issue_3560_log3.txt,True,False,,86
+github_issue_3560_log4.txt,True,False,,92
+github_issue_3567_log0.txt,False,False,,16
+github_issue_356_log0.txt,False,False,,16
+github_issue_3595_log3.txt,True,False,,752
+github_issue_3598_log0.txt,True,False,,12
+github_issue_3598_log1.txt,True,False,,108
+github_issue_3598_log2.txt,True,False,,422
+github_issue_35_log5.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,274
+github_issue_3602_log0.txt,True,False,,124
+github_issue_361_log0.txt,True,False,,21
+github_issue_3644_log0.txt,True,False,,908
+github_issue_3647_log0.txt,True,False,,108
+github_issue_364_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,48
+github_issue_364_log1.txt,False,False,,58
+github_issue_3659_log0.txt,True,False,,10
+github_issue_3659_log1.txt,True,False,,1084
+github_issue_3659_log2.txt,True,False,,10
+github_issue_3661_log0.txt,True,False,,1134
+github_issue_3663_log1.txt,False,False,,201
+github_issue_366_log0.txt,True,False,,52
+github_issue_370_log1.txt,True,False,,16
+github_issue_3728_log1.txt,True,False,,34
+github_issue_3728_log2.txt,True,False,,34
+github_issue_3728_log4.txt,True,False,,32
+github_issue_3728_log5.txt,True,False,,210
+github_issue_375_log1.txt,False,False,,108
+github_issue_3763_log2.txt,False,True,Kernel Exception; Kernel Oops,373
+github_issue_3769_log1.txt,False,False,,199
+github_issue_376_log3.txt,False,False,,322
+github_issue_378_log0.txt,False,False,,86
+github_issue_378_log2.txt,False,False,,538
+github_issue_378_log3.txt,True,False,,672
+github_issue_3814_log1.txt,True,True,Filesystem Error,1128
+github_issue_3816_log0.txt,True,False,,52
+github_issue_3816_log1.txt,True,False,,18
+github_issue_3817_log0.txt,True,False,,18
+github_issue_3817_log3.txt,True,False,,18
+github_issue_381_log0.txt,False,False,,6
+github_issue_381_log4.txt,True,False,,31
+github_issue_3839_log3.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,232
+github_issue_383_log0.txt,True,False,,1332
+github_issue_383_log2.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,126
+github_issue_3842_log0.txt,True,False,,8
+github_issue_3842_log1.txt,True,False,,250
+github_issue_3860_log4.txt,False,False,,12
+github_issue_3861_log1.txt,True,False,,12
+github_issue_3861_log2.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,184
+github_issue_3864_log4.txt,False,False,,204
+github_issue_3870_log0.txt,False,False,,84
+github_issue_3889_log1.txt,False,False,,101
+github_issue_3893_log0.txt,True,False,,1474
+github_issue_3893_log1.txt,False,False,,142
+github_issue_3893_log2.txt,True,False,,1216
+github_issue_3893_log3.txt,False,False,,132
+github_issue_3919_log0.txt,True,False,,20
+github_issue_3925_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),94
+github_issue_393_log1.txt,False,False,,33
+github_issue_3942_log0.txt,True,False,,14
+github_issue_396_log0.txt,True,True,Kernel Exception; Kernel Oops,70
+github_issue_3971_log1.txt,True,False,,24
+github_issue_3971_log4.txt,False,False,,22
+github_issue_3971_log5.txt,True,False,,56
+github_issue_3971_log6.txt,False,False,,84
+github_issue_3974_log0.txt,True,False,,10
+github_issue_3974_log1.txt,True,False,,388
+github_issue_3981_log0.txt,True,False,,30
+github_issue_3981_log1.txt,False,False,,44
+github_issue_3_log1.txt,True,False,,604
+github_issue_3_log2.txt,True,False,,194
+github_issue_3_log3.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,328
+github_issue_4009_log0.txt,True,True,Kernel BUG; Kernel Oops,102
+github_issue_4009_log1.txt,True,True,Kernel BUG; Kernel Oops,90
+github_issue_4020_log1.txt,True,False,,18
+github_issue_4041_log5.txt,False,False,,10
+github_issue_4056_log0.txt,True,False,,32
+github_issue_4068_log1.txt,True,False,,944
+github_issue_4068_log3.txt,False,False,,12
+github_issue_4074_log2.txt,True,False,,40
+github_issue_4074_log3.txt,True,True,Filesystem Error,58
+github_issue_4077_log1.txt,True,False,,594
+github_issue_4093_log0.txt,True,False,,14
+github_issue_4100_log0.txt,True,True,RCU Stall,82
+github_issue_4117_log0.txt,True,False,,110
+github_issue_4117_log1.txt,True,False,,808
+github_issue_4125_log4.txt,False,False,,20
+github_issue_4128_log0.txt,True,False,,42
+github_issue_4130_log0.txt,True,False,,40
+github_issue_4130_log1.txt,True,False,,58
+github_issue_4130_log4.txt,False,False,,64
+github_issue_4131_log3.txt,False,False,,22
+github_issue_4161_log0.txt,True,False,,40
+github_issue_4161_log1.txt,True,False,,986
+github_issue_4183_log0.txt,True,False,,10
+github_issue_4197_log0.txt,True,False,,42
+github_issue_4197_log1.txt,True,False,,116
+github_issue_4197_log2.txt,True,False,,12
+github_issue_4202_log2.txt,True,False,,1366
+github_issue_421_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,165
+github_issue_421_log3.txt,True,False,,1352
+github_issue_4231_log1.txt,True,False,,16
+github_issue_4250_log0.txt,True,False,,928
+github_issue_4250_log2.txt,False,False,,102
+github_issue_428_log0.txt,True,False,,16
+github_issue_4299_log4.txt,False,False,,28
+github_issue_4323_log0.txt,True,False,,10
+github_issue_4328_log0.txt,True,False,,1244
+github_issue_432_log2.txt,False,False,,132
+github_issue_4338_log0.txt,True,False,,50
+github_issue_4338_log1.txt,True,False,,20
+github_issue_4351_log0.txt,True,False,,62
+github_issue_4369_log3.txt,True,False,,40
+github_issue_436_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,39
+github_issue_4380_log3.txt,True,False,,1400
+github_issue_4383_log0.txt,False,False,,26
+github_issue_4383_log3.txt,True,True,Kernel BUG; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),96
+github_issue_4395_log3.txt,True,False,,322
+github_issue_4401_log0.txt,True,True,Kernel Exception; Kernel Oops,44
+github_issue_4406_log1.txt,False,False,,5
+github_issue_4427_log0.txt,True,False,,1244
+github_issue_4427_log1.txt,True,False,,1558
+github_issue_442_log5.txt,True,False,,1384
+github_issue_4439_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,132
+github_issue_4446_log1.txt,False,False,,98
+github_issue_4489_log0.txt,True,False,,1192
+github_issue_4489_log2.txt,False,False,,42
+github_issue_4489_log3.txt,True,False,,48
+github_issue_4489_log4.txt,True,False,,48
+github_issue_4493_log0.txt,True,False,,1020
+github_issue_4495_log0.txt,True,False,,1376
+github_issue_4495_log1.txt,True,False,,90
+github_issue_4502_log3.txt,False,False,,110
+github_issue_4506_log0.txt,True,False,,846
+github_issue_4513_log2.txt,True,False,,100
+github_issue_4516_log1.txt,True,False,,30
+github_issue_451_log2.txt,False,False,,530
+github_issue_4537_log0.txt,False,False,,24
+github_issue_4597_log16.txt,False,False,,34
+github_issue_4597_log17.txt,False,False,,24
+github_issue_459_log2.txt,True,False,,1434
+github_issue_4600_log0.txt,True,False,,128
+github_issue_4600_log1.txt,True,False,,504
+github_issue_4601_log0.txt,True,False,,20
+github_issue_4601_log1.txt,True,False,,50
+github_issue_4601_log2.txt,False,False,,78
+github_issue_4626_log3.txt,True,False,,12
+github_issue_4627_log0.txt,True,False,,14
+github_issue_4627_log1.txt,True,False,,22
+github_issue_4627_log4.txt,True,False,,14
+github_issue_4634_log1.txt,False,False,,303
+github_issue_4693_log0.txt,True,False,,1202
+github_issue_4694_log0.txt,True,False,,18
+github_issue_4695_log1.txt,True,False,,918
+github_issue_4707_log2.txt,True,False,,14
+github_issue_4711_log4.txt,True,False,,1400
+github_issue_4791_log1.txt,False,False,,20
+github_issue_4791_log3.txt,False,False,,12
+github_issue_4827_log1.txt,True,False,,338
+github_issue_4828_log0.txt,True,True,Kernel Panic; Kernel Panic (not syncing),66
+github_issue_4833_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,262
+github_issue_4836_log0.txt,False,False,,18
+github_issue_4839_log1.txt,True,False,,18
+github_issue_483_log0.txt,True,True,Kernel Exception; Kernel Oops,358
+github_issue_4857_log4.txt,False,False,,176
+github_issue_4858_log0.txt,True,False,,36
+github_issue_4872_log1.txt,True,False,,92
+github_issue_4872_log2.txt,True,False,,76
+github_issue_4874_log0.txt,False,False,,382
+github_issue_4874_log1.txt,False,False,,120
+github_issue_4874_log2.txt,True,False,,30
+github_issue_4885_log0.txt,False,False,,144
+github_issue_4886_log0.txt,True,False,,28
+github_issue_4888_log2.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,106
+github_issue_4898_log5.txt,True,False,,930
+github_issue_4903_log0.txt,True,True,Kernel Exception; Kernel Oops,266
+github_issue_4928_log1.txt,True,False,,24
+github_issue_4928_log2.txt,True,False,,54
+github_issue_4950_log0.txt,True,False,,12
+github_issue_4962_log0.txt,True,False,,114
+github_issue_5014_log1.txt,True,False,,10
+github_issue_5025_log1.txt,False,True,Kernel Exception; Kernel Oops,128
+github_issue_5029_log1.txt,True,False,,1302
+github_issue_5031_log0.txt,True,False,,162
+github_issue_5031_log1.txt,True,False,,430
+github_issue_5031_log2.txt,True,False,,26
+github_issue_5068_log2.txt,True,False,,32
+github_issue_5088_log0.txt,True,False,,12
+github_issue_5088_log6.txt,True,False,,220
+github_issue_5088_log7.txt,False,False,,26
+github_issue_5093_log0.txt,True,False,,188
+github_issue_5093_log1.txt,True,False,,738
+github_issue_50_log0.txt,True,True,Kernel BUG; Kernel Exception; Kernel Oops; NULL Pointer Dereference,25
+github_issue_5102_log7.txt,True,False,,480
+github_issue_5102_log8.txt,False,False,,44
+github_issue_5102_log9.txt,False,False,,154
+github_issue_510_log0.txt,True,True,Kernel Panic; Kernel Panic (not syncing); Stack Corruption,9
+github_issue_5124_log2.txt,True,False,,1512
+github_issue_5124_log5.txt,False,False,,178
+github_issue_5126_log0.txt,True,False,,46
+github_issue_5138_log0.txt,True,False,,110
+github_issue_5138_log3.txt,False,False,,12
+github_issue_5138_log4.txt,False,False,,22
+github_issue_5138_log5.txt,False,False,,298
+github_issue_5138_log6.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,162
+github_issue_5138_log7.txt,False,False,,62
+github_issue_5138_log8.txt,False,False,,96
+github_issue_5167_log1.txt,True,False,,18
+github_issue_5186_log0.txt,False,False,,120
+github_issue_5188_log5.txt,True,False,,36
+github_issue_5188_log6.txt,True,False,,64
+github_issue_5190_log3.txt,False,False,,12
+github_issue_51_log0.txt,False,False,,29
+github_issue_51_log1.txt,True,False,,205
+github_issue_520_log1.txt,True,False,,17
+github_issue_5217_log0.txt,True,False,,10
+github_issue_5221_log3.txt,True,False,,1124
+github_issue_5235_log3.txt,True,False,,8
+github_issue_524_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,53
+github_issue_5271_log0.txt,False,False,,172
+github_issue_5279_log0.txt,True,False,,12
+github_issue_5279_log1.txt,True,False,,12
+github_issue_5297_log0.txt,False,False,,42
+github_issue_5298_log2.txt,False,False,,86
+github_issue_530_log0.txt,True,False,,104
+github_issue_535_log0.txt,False,False,,676
+github_issue_5380_log3.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),116
+github_issue_5398_log3.txt,True,False,,962
+github_issue_5445_log0.txt,True,False,,46
+github_issue_5468_log0.txt,False,False,,14
+github_issue_548_log0.txt,True,False,,257
+github_issue_5491_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,156
+github_issue_5505_log1.txt,False,False,,8
+github_issue_5511_log0.txt,False,False,,22
+github_issue_5522_log0.txt,True,False,,1378
+github_issue_5524_log1.txt,True,False,,16
+github_issue_552_log0.txt,True,False,,22
+github_issue_5535_log1.txt,True,False,,8
+github_issue_5535_log2.txt,True,False,,12
+github_issue_553_log1.txt,True,False,,1662
+github_issue_5541_log0.txt,True,False,,70
+github_issue_5558_log4.txt,True,False,,1978
+github_issue_5568_log0.txt,False,False,,18
+github_issue_5568_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,94
+github_issue_5570_log0.txt,True,False,,10
+github_issue_5570_log1.txt,True,False,,10
+github_issue_557_log1.txt,False,False,,16
+github_issue_557_log2.txt,False,False,,58
+github_issue_5581_log0.txt,True,True,Init Process Killed; Kernel Panic; Kernel Panic (not syncing),8
+github_issue_5581_log1.txt,True,True,Init Process Killed; Kernel Panic; Kernel Panic (not syncing),8
+github_issue_5592_log0.txt,False,False,,22
+github_issue_5598_log0.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,106
+github_issue_5608_log3.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,160
+github_issue_5670_log0.txt,True,False,,8
+github_issue_5670_log1.txt,True,False,,8
+github_issue_5676_log0.txt,False,False,,1088
+github_issue_5676_log1.txt,True,True,Kernel Exception; Kernel Oops,92
+github_issue_5683_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,114
+github_issue_570_log0.txt,False,False,,38
+github_issue_570_log1.txt,True,False,,4
+github_issue_570_log2.txt,True,True,RCU Stall,35
+github_issue_5713_log0.txt,True,False,,16
+github_issue_5724_log3.txt,False,False,,14
+github_issue_5730_log0.txt,True,False,,52
+github_issue_5747_log0.txt,False,False,,470
+github_issue_574_log0.txt,True,False,,1168
+github_issue_5758_log2.txt,True,False,,1000
+github_issue_5768_log0.txt,False,True,Filesystem Error; SD Card I/O Error,138
+github_issue_5784_log5.txt,True,False,,1188
+github_issue_5789_log0.txt,True,False,,84
+github_issue_5790_log0.txt,False,False,,260
+github_issue_5795_log2.txt,True,False,,566
+github_issue_5814_log3.txt,True,False,,1958
+github_issue_5817_log0.txt,True,False,,36
+github_issue_5843_log2.txt,True,False,,8
+github_issue_5849_log0.txt,True,False,,18
+github_issue_5876_log1.txt,False,False,,10
+github_issue_5881_log1.txt,True,False,,8
+github_issue_5901_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,130
+github_issue_5911_log1.txt,False,False,,10
+github_issue_5927_log0.txt,True,False,,12
+github_issue_5932_log0.txt,True,False,,2166
+github_issue_5933_log1.txt,False,False,,68
+github_issue_5948_log4.txt,True,False,,84
+github_issue_5964_log0.txt,True,False,,76
+github_issue_5970_log1.txt,True,False,,1248
+github_issue_5975_log7.txt,False,False,,36
+github_issue_5988_log2.txt,True,False,,398
+github_issue_601_log0.txt,False,False,,57
+github_issue_6042_log0.txt,True,False,,28
+github_issue_6053_log4.txt,False,False,,74
+github_issue_606_log0.txt,True,True,Init Process Killed; Kernel Panic; Kernel Panic (not syncing),18
+github_issue_6082_log0.txt,True,False,,10
+github_issue_611_log0.txt,False,False,,1716
+github_issue_611_log1.txt,True,True,Filesystem Error,350
+github_issue_612_log0.txt,True,False,,312
+github_issue_6145_log4.txt,False,False,,430
+github_issue_6146_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,114
+github_issue_614_log1.txt,True,False,,2440
+github_issue_6159_log0.txt,True,False,,994
+github_issue_6160_log0.txt,False,False,,10
+github_issue_6167_log3.txt,True,False,,58
+github_issue_6196_log1.txt,False,False,,30
+github_issue_6206_log0.txt,True,False,,36
+github_issue_620_log0.txt,True,False,,32
+github_issue_621_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,47
+github_issue_6220_log4.txt,True,False,,8
+github_issue_6220_log9.txt,True,False,,8
+github_issue_622_log2.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,249
+github_issue_6240_log0.txt,False,False,,12
+github_issue_624_log0.txt,True,False,,4
+github_issue_6258_log1.txt,False,False,,20
+github_issue_6298_log3.txt,False,False,,174
+github_issue_62_log1.txt,False,False,,27
+github_issue_6305_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,176
+github_issue_6321_log1.txt,False,False,,10
+github_issue_6321_log2.txt,False,False,,108
+github_issue_6327_log0.txt,False,False,,36
+github_issue_632_log0.txt,True,False,,7
+github_issue_6341_log0.txt,True,False,,8
+github_issue_6341_log4.txt,False,False,,184
+github_issue_6341_log5.txt,True,False,,224
+github_issue_6349_log0.txt,False,False,,8
+github_issue_6354_log0.txt,False,False,,26
+github_issue_6354_log2.txt,False,False,,40
+github_issue_6389_log2.txt,True,False,,78
+github_issue_6407_log1.txt,False,False,,32
+github_issue_6407_log3.txt,True,False,,38
+github_issue_640_log1.txt,False,False,,128
+github_issue_6414_log3.txt,True,False,,908
+github_issue_643_log0.txt,True,True,Kernel BUG; Kernel Panic; Kernel Panic (not syncing),214
+github_issue_6451_log0.txt,False,False,,174
+github_issue_6456_log4.txt,True,False,,22
+github_issue_6456_log5.txt,False,False,,122
+github_issue_6462_log1.txt,True,False,,12
+github_issue_6471_log1.txt,False,False,,1120
+github_issue_6503_log0.txt,False,False,,36
+github_issue_6512_log0.txt,True,False,,34
+github_issue_6516_log0.txt,True,False,,14
+github_issue_6520_log0.txt,True,False,,950
+github_issue_6527_log3.txt,False,False,,10
+github_issue_6527_log6.txt,True,False,,136
+github_issue_6530_log0.txt,False,False,,58
+github_issue_6538_log0.txt,False,False,,94
+github_issue_6538_log4.txt,False,False,,202
+github_issue_6538_log5.txt,True,False,,1232
+github_issue_654_log8.txt,False,False,,460
+github_issue_6559_log0.txt,True,False,,12
+github_issue_6561_log2.txt,True,False,,204
+github_issue_6573_log0.txt,True,False,,8
+github_issue_6608_log0.txt,True,False,,72
+github_issue_6616_log0.txt,True,False,,29
+github_issue_6624_log0.txt,True,False,,672
+github_issue_6624_log2.txt,True,False,,5
+github_issue_6647_log0.txt,False,False,,10
+github_issue_6647_log1.txt,True,False,,11
+github_issue_6647_log3.txt,False,False,,8
+github_issue_6656_log0.txt,False,False,,4
+github_issue_6656_log2.txt,False,False,,8
+github_issue_6656_log3.txt,True,False,,643
+github_issue_6660_log1.txt,False,False,,9
+github_issue_6660_log2.txt,False,False,,6
+github_issue_6673_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,50
+github_issue_668_log0.txt,False,False,,194
+github_issue_668_log2.txt,False,False,,28
+github_issue_6698_log0.txt,False,False,,10
+github_issue_670_log5.txt,False,False,,54
+github_issue_6739_log0.txt,False,False,,16
+github_issue_673_log0.txt,True,False,,6
+github_issue_673_log1.txt,True,False,,6
+github_issue_673_log2.txt,True,False,,13
+github_issue_6753_log0.txt,False,False,,8
+github_issue_6753_log5.txt,True,False,,7
+github_issue_6753_log6.txt,True,False,,4
+github_issue_6755_log0.txt,False,False,,25
+github_issue_6755_log1.txt,False,False,,496
+github_issue_6755_log2.txt,False,False,,496
+github_issue_6774_log2.txt,False,False,,26
+github_issue_6777_log0.txt,True,False,,57
+github_issue_6777_log1.txt,True,False,,360
+github_issue_6778_log4.txt,True,True,Kernel Exception; Kernel Oops,44
+github_issue_6783_log0.txt,False,False,,12
+github_issue_6812_log1.txt,True,False,,56
+github_issue_6812_log2.txt,True,False,,46
+github_issue_6814_log0.txt,True,False,,51
+github_issue_6814_log1.txt,True,False,,43
+github_issue_6815_log1.txt,True,False,,52
+github_issue_681_log0.txt,True,False,,1034
+github_issue_6821_log0.txt,False,False,,43
+github_issue_6821_log2.txt,True,False,,731
+github_issue_6832_log2.txt,True,False,,12
+github_issue_6832_log3.txt,False,False,,137
+github_issue_6832_log5.txt,False,False,,4
+github_issue_6834_log5.txt,True,False,,36
+github_issue_6849_log5.txt,True,False,,668
+github_issue_6861_log0.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),71
+github_issue_6861_log1.txt,True,False,,687
+github_issue_6878_log1.txt,True,False,,646
+github_issue_6908_log3.txt,True,False,,9
+github_issue_690_log0.txt,False,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,641
+github_issue_6925_log0.txt,False,False,,55
+github_issue_6950_log2.txt,True,False,,41
+github_issue_6952_log1.txt,True,False,,35
+github_issue_6960_log0.txt,True,False,,14
+github_issue_6967_log2.txt,True,False,,5
+github_issue_6976_log2.txt,True,False,,74
+github_issue_6984_log0.txt,False,False,,61
+github_issue_6998_log0.txt,False,False,,18
+github_issue_704_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,46
+github_issue_705_log2.txt,False,False,,71
+github_issue_7085_log1.txt,True,False,,98
+github_issue_7091_log3.txt,True,False,,5
+github_issue_7136_log0.txt,True,False,,13
+github_issue_7151_log0.txt,False,False,,42
+github_issue_7174_log0.txt,True,False,,50
+github_issue_7175_log0.txt,False,False,,16
+github_issue_7181_log0.txt,False,False,,26
+github_issue_7181_log1.txt,True,False,,5
+github_issue_7211_log1.txt,True,False,,20
+github_issue_7228_log0.txt,False,False,,15
+github_issue_7228_log5.txt,False,False,,6
+github_issue_7230_log4.txt,False,False,,8
+github_issue_7242_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,44
+github_issue_7249_log1.txt,False,False,,5
+github_issue_7275_log0.txt,False,False,,48
+github_issue_7275_log1.txt,False,False,,86
+github_issue_7275_log2.txt,True,False,,8
+github_issue_728_log1.txt,False,False,,46
+github_issue_7301_log5.txt,False,False,,12
+github_issue_7304_log2.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),57
+github_issue_7319_log2.txt,True,False,,7
+github_issue_7324_log4.txt,False,False,,9
+github_issue_732_log1.txt,False,False,,111
+github_issue_7354_log0.txt,True,False,,6
+github_issue_7364_log0.txt,False,False,,10
+github_issue_7372_log0.txt,True,False,,13
+github_issue_7412_log0.txt,True,False,,9
+github_issue_755_log2.txt,True,False,,1048
+github_issue_764_log0.txt,True,False,,8
+github_issue_767_log1.txt,False,False,,11
+github_issue_776_log0.txt,False,False,,610
+github_issue_777_log0.txt,True,False,,5
+github_issue_777_log1.txt,True,False,,20
+github_issue_783_log0.txt,True,False,,174
+github_issue_790_log0.txt,False,False,,4
+github_issue_790_log2.txt,True,False,,8
+github_issue_792_log1.txt,False,False,,1279
+github_issue_805_log0.txt,True,False,,5
+github_issue_811_log0.txt,False,True,Kernel Oops,47
+github_issue_811_log1.txt,False,False,,46
+github_issue_811_log3.txt,False,False,,470
+github_issue_817_log2.txt,False,False,,417
+github_issue_819_log1.txt,False,False,,47
+github_issue_819_log3.txt,False,False,,44
+github_issue_821_log0.txt,True,True,Filesystem Error,41
+github_issue_822_log0.txt,True,False,,66
+github_issue_828_log1.txt,False,False,,108
+github_issue_830_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,116
+github_issue_837_log0.txt,True,False,,26
+github_issue_843_log1.txt,True,True,Kernel Panic; Kernel Panic (not syncing),51
+github_issue_859_log0.txt,True,False,,52
+github_issue_865_log0.txt,True,True,Kernel Exception; Kernel Oops,1586
+github_issue_867_log0.txt,False,False,,46
+github_issue_867_log1.txt,True,False,,1047
+github_issue_872_log0.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,44
+github_issue_875_log0.txt,True,False,,11
+github_issue_878_log1.txt,True,True,Kernel Exception; Kernel Oops; NULL Pointer Dereference,386
+github_issue_884_log0.txt,True,True,RCU Stall,59
+github_issue_885_log0.txt,True,False,,162
+github_issue_885_log1.txt,True,False,,29
+github_issue_914_log0.txt,True,True,Init Process Killed; Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,175
+github_issue_92_log0.txt,True,False,,790
+github_issue_92_log1.txt,False,False,,288
+github_issue_935_log0.txt,False,False,,36
+github_issue_935_log1.txt,False,False,,10
+github_issue_937_log0.txt,True,False,,23
+github_issue_937_log1.txt,True,False,,31
+github_issue_937_log2.txt,True,True,Kernel Exception; Kernel Oops; Kernel Panic; Kernel Panic (not syncing); NULL Pointer Dereference,118
+github_issue_944_log0.txt,True,False,,60
+github_issue_944_log1.txt,True,True,Kernel BUG; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),80
+github_issue_951_log0.txt,True,True,Filesystem Error,5
+github_issue_951_log1.txt,True,True,Filesystem Error,7
+github_issue_959_log0.txt,True,False,,32
+github_issue_959_log1.txt,True,False,,17
+github_issue_959_log2.txt,True,False,,133
+github_issue_961_log0.txt,True,True,Init Process Killed; Kernel BUG; Kernel Oops; Kernel Panic; Kernel Panic (not syncing),212
+github_issue_973_log0.txt,False,False,,1820
+github_issue_978_log0.txt,True,True,Filesystem Error,92
+github_issue_984_log0.txt,True,True,Filesystem Error; SD Card I/O Error,20
+github_issue_987_log0.txt,True,False,,10
+github_issue_987_log1.txt,True,False,,74

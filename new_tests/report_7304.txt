@@ -1,0 +1,41 @@
+
+=================================================================
+  BOOT LOG ANALYSIS REPORT
+=================================================================
+  File:       github_issue_7304_crash.txt
+  Analyzed:   2026-06-13T17:06:55
+  Boot Args:  Not found
+=================================================================
+
+  SUMMARY
+  .......................................................
+  Boot Result:       DEGRADED (kernel errors detected)
+  Total Anomalies:   48
+  Critical Issues:   3
+  Warnings:          45
+  Models Used:       LSTM, RULE_KERNEL
+
+  =======================================================
+  CRITICAL ISSUES
+  =======================================================
+
+  1. [Kernel] Line 18
+     Kernel Oops
+     >> Type: Kernel Panic due to Memory Corruption
+     >> Resolution: Run `sudo apt update && sudo apt full-upgrade` to ensure the system is up-to-date, then modify the `/etc/sysctl.conf` file by adding `vm.swappiness=10` to reduce memory swapping, and finally reboot the system with `sudo reboot` to apply the changes.
+     >> Source: AI Analysis (Groq)
+
+  2. [Kernel] Line 55
+     Kernel Panic / Crash
+     >> Type: Kernel Panic
+     >> Resolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.
+     >> Source: Knowledge Base (HIGH confidence)
+
+  3. [Kernel] Line 61
+     Kernel Panic / Crash
+     >> Type: Kernel Panic
+     >> Resolution: The kernel encountered an unrecoverable error. Check the lines above for the root cause (NULL deref, OOM, init killed). If 'VFS: Unable to mount root fs', verify root= in bootargs points to correct partition.
+     >> Source: Knowledge Base (HIGH confidence)
+
+=================================================================
+

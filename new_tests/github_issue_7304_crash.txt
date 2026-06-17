@@ -1,0 +1,63 @@
+UDP+EDNS0 → UDP → TCP → UDP
+Feb 11 2026 18:28:41 
+Copyright (c) 2012 Broadcom
+version ce768004a1c9657e60b33b0cc413d8e07320cb0d (clean) (release) (start)
+[  67.742532] Unable to handle kernel paging request at virtual address 00000000418cfe84
+[  67.742587] Mem abort info:
+[  67.742526]   ESR = 0x0000000096000004
+[  67.742567]   EC = 0x25: DABT (current EL), IL = 32 bits
+[  67.742597]   SET = 0, FnV = 0
+[  67.742623]   EA = 0, S1PTW = 0
+[  67.742643]   FSC = 0x04: level 0 translation fault
+[  67.742669] Data abort info:
+[  67.742686]   ISV = 0, ISS = 0x00000004, ISS2 = 0x00000000
+[  67.742708]   CM = 0, GCS = 0, WnR = 0, TnD = 0, TagAccess = 0
+[  67.742738]   GCS = 0, Overlay = 0, DirtyBit = 0, Xs = 0
+[  67.742765] user pgtable: 4k pages, 48-bit VAs, pgd=0000000005a17c000
+[  67.742797] [00000000418cfe84] pgd=0000000000000000, p4d=0000000000000000
+[  67.742841] Internal error: Oops: General Fault [#1] SMP
+[  67.743432] CPU: 0 UID: 1000 PID: 1091 Comm: syncthing Tainted: G   6.18.20-1-rpi #1 PREEMPT
+[  67.743450] Hardware name: Raspberry Pi 4 Model B Rev 1.1 (DT)
+[  67.743530] pstate: 00000005 (nzcv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[  67.743606]  pc : kfree_skb_list_reason+0x68/0x2b8
+[  67.743634]  lr : kfree_skb_list_reason+0x48/0x2b8
+[  67.743641]  sp : ffff800080003b40
+[  67.743659] x29: ffff800080003b40 x28: ffff00004151ca00 x27: 0000000000000000
+[  67.743691] x26: 0000000000000000 x25: ffff00004151c000 x24: ffffcc6a4a70e170
+[  67.743722] x23: ffff00004151c000 x22: 0000000000000002 x21: 00000000410cfdb0 x18: 0000000000000010
+[  67.743820] x17: ffff3399e2109a000 x16: ffff800000000000 x15: 0000000000000000
+[  67.743870] x14: 0000000000000000 x13: 0000000000000000 x12: 0000000000000000
+[  67.743911] x11: 0000000000000000 x10: 0000000000000000  x9: 0000000000000000
+[  67.743943]  x8: ffff800080003c68  x7: 0000000000000000  x6: 000000000000003f
+[  67.743977]  x5: 0000000000000040  x4: fffffffffffffe0   x3: 0000000000000028
+[  67.744001]  x2: 0000000000000001  x1: 0000000000000000  x0: ffff800080003be0
+[  67.744021] Call trace:
+[  67.744032]  kfree_skb_list_reason+0x68/0x2b8 (P)
+[  67.744056]  skb_release_data+0x118/0x188
+[  67.744068]  skb_release_data+0x5c/0xc8
+[  67.744081]  dev_kfree_skb_any_reason+0x4c/0x58
+[  67.744093]  bcmgenet_rx_poll+0x318/0x660
+[  67.744110]  __napi_poll+0x44/0x2a8
+[  67.744132]  net_rx_action+0x240/0x338
+[  67.744146]  handle_softirq+0x11c/0x350
+[  67.744162]  __do_softirq+0x1c/0x30
+[  67.744176]  ___do_softirq+0x28/0x38
+[  67.744193]  call_on_irq_stack+0x30/0x88
+[  67.744210]  do_softirq_own_stack+0x24/0x50
+[  67.744227]  __irq_exit_rcu+0x10/0x108
+[  67.744241]  irq_exit_rcu+0x18/0x38
+[  67.744254]  el0_interrupt+0x18/0xc0
+[  67.744270]  __el0_irq_handler_common+0x18/0x28
+[  67.744285]  el0t_64_irq_handler+0x10/0x20
+[  67.744300]  el0t_64_irq+0x198/0x1a0
+[  67.744317] Code: 9122dc318 d503201f d503201f d503201f (b9404600)
+[  67.744350] ---[ end trace 0000000000000000 ]---
+[  67.744359] Kernel panic - not syncing: Oops: Fatal exception in interrupt
+[  67.745313] SMP: stopping secondary CPUs
+[  67.746257] Memory Offset: 0x1c6a55000000 from 0xffff800000000000
+[  67.747203] PHYS_OFFSET: 0x0
+[  67.748134] CPU features: 0x0680000,04027800,40004000,0400421b
+[  67.749561] Memory Limit: none
+[  67.749561] ---[ end Kernel panic - not syncing: Oops: Fatal exception in interrupt ]---
+ethtool --set-eee <eth-interface> eee off
+IgnorePkg = linux-rpi linux-rpi-headers
