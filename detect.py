@@ -96,17 +96,54 @@ def generate_report(filepath, report, resolutions, detector):
             if scores:
                 lstm_summary['avg_score'] = sum(scores) / len(scores)
     
-    # Determine boot result
+    # Determine boot result (smarter classification)
     boot_result = "HEALTHY"
+    
+    # Check if the log shows a successful boot completion
+    boot_completed = False
+    try:
+        with open(filepath, 'r', errors='replace') as f:
+            content = f.read()
+        # Check for common boot completion markers
+        if ('Boot Successful!' in content or 
+            'Reached target' in content or
+            'Started Login Service' in content or
+            'login:' in content.split('\n')[-20:] if len(content.split('\n')) > 20 else False):
+            boot_completed = True
+        # Check if log ends with kernel running (no panic)
+        last_lines = content.strip().split('\n')[-5:]
+        has_panic = any('panic' in l.lower() for l in last_lines)
+        has_end_marker = any('Boot Successful!' in l or 'systemd' in l for l in last_lines)
+        if has_end_marker and not has_panic:
+            boot_completed = True
+    except:
+        pass
+    
     if critical:
         uboot_critical = [a for a in critical if 'UBOOT' in a.get('model', '')]
-        kernel_critical = [a for a in critical if 'KERNEL' in a.get('model', '')]
+        kernel_critical = [a for a in critical if 'UBOOT' not in a.get('model', '')]
         if uboot_critical and not kernel_critical:
             boot_result = "FAILED (U-Boot phase errors, kernel may not have started)"
         elif kernel_critical:
-            boot_result = "DEGRADED (kernel errors detected)"
+            # Check if boot still completed despite errors
+            if boot_completed:
+                boot_result = "COMPLETED WITH ERRORS (boot finished but issues detected)"
+            else:
+                # Check for fatal panics vs recoverable errors
+                has_panic = any('panic' in a.get('reason', '').lower() or 'crash' in a.get('reason', '').lower() for a in kernel_critical)
+                if has_panic:
+                    boot_result = "FAILED (kernel panic)"
+                else:
+                    boot_result = "DEGRADED (kernel errors detected)"
         else:
             boot_result = "ANOMALOUS"
+    elif warnings and not boot_completed:
+        boot_result = "HEALTHY (with warnings)"
+    elif boot_completed:
+        if warnings:
+            boot_result = "HEALTHY (with warnings)"
+        else:
+            boot_result = "HEALTHY"
     
     bootargs = extract_bootargs(filepath)
     
@@ -322,13 +359,120 @@ Examples:
     report = detector.detect(args.logfile)
     detect_time = time.time() - t0
     
+    # ===== AI SWEEP: Use Groq as a DETECTION model =====
+    # Send a log summary to the AI and ask it to find anything the models missed.
+    # This is the ultimate safety net — 1 API call regardless of log size.
+    if args.ai and detector.groq_client:
+        try:
+            with open(args.logfile, 'r', errors='replace') as f:
+                all_lines = f.readlines()
+            
+            # Build a compact log summary: first 50 + last 50 lines
+            if len(all_lines) > 100:
+                summary_lines = all_lines[:50] + ['\n... (middle lines omitted) ...\n'] + all_lines[-50:]
+            else:
+                summary_lines = all_lines
+            log_summary = ''.join(summary_lines)
+            
+            # List already-detected issues so the AI doesn't repeat them
+            already_found = []
+            for a in report:
+                already_found.append(f"  Line {a['line']}: {a['reason']} [{a['severity']}]")
+            already_str = '\n'.join(already_found[:20]) if already_found else '  (none detected yet)'
+            
+            sweep_prompt = f"""You are analyzing a Raspberry Pi boot log for errors.
+
+The following issues have ALREADY been detected by automated models:
+{already_str}
+
+Below is a summary of the log (first 50 + last 50 lines):
+---
+{log_summary[:4000]}
+---
+
+TASK: Identify any ADDITIONAL errors, warnings, or anomalies that were NOT already detected above.
+Focus on: driver failures, hardware errors, configuration mistakes, timeout patterns, missing components.
+Ignore normal informational messages.
+
+Reply with ONLY a JSON array of objects, each with:
+  {{"line_hint": "approximate text from the log line", "reason": "short description", "severity": "CRITICAL or WARNING"}}
+
+If there are NO additional issues, reply with: []"""
+            
+            sweep_response = detector.groq_client.chat.completions.create(
+                messages=[
+                    {"role": "system", "content": "You are a Linux kernel log analysis expert. Return only valid JSON."},
+                    {"role": "user", "content": sweep_prompt}
+                ],
+                model="llama-3.3-70b-versatile",
+                max_tokens=500,
+                temperature=0.1
+            )
+            
+            sweep_text = sweep_response.choices[0].message.content.strip()
+            
+            # Parse the AI response
+            import json as _json
+            try:
+                # Extract JSON array from response (handle markdown code blocks)
+                if '```' in sweep_text:
+                    sweep_text = sweep_text.split('```')[1]
+                    if sweep_text.startswith('json'):
+                        sweep_text = sweep_text[4:]
+                
+                ai_findings = _json.loads(sweep_text)
+                if isinstance(ai_findings, list):
+                    for finding in ai_findings[:5]:  # Cap at 5 AI-detected issues
+                        # Try to find the actual line number
+                        hint = finding.get('line_hint', '')
+                        matched_line = None
+                        if hint:
+                            for i, l in enumerate(all_lines):
+                                if hint[:30] in l:
+                                    matched_line = i + 1
+                                    break
+                        
+                        report.append({
+                            'line': matched_line or '?',
+                            'reason': f"AI Sweep: {finding.get('reason', 'Unknown')}",
+                            'severity': finding.get('severity', 'WARNING'),
+                            'model': 'AI_SWEEP',
+                            'raw': hint
+                        })
+                    if ai_findings:
+                        print(f"  AI Sweep found {len(ai_findings)} additional issue(s)")
+            except (_json.JSONDecodeError, ValueError):
+                pass  # AI didn't return valid JSON — skip silently
+        except Exception as e:
+            print(f"  AI Sweep skipped: {e}")
+    
     # Get resolutions for ALL anomalies: critical first, then warnings up to cap
     resolutions = {}
+    critical = [a for a in report if a['severity'] == 'CRITICAL']
+    warnings = [a for a in report if a['severity'] != 'CRITICAL']
     if args.ai:
-        critical = [a for a in report if a['severity'] == 'CRITICAL']
-        warnings = [a for a in report if a['severity'] != 'CRITICAL']
-        # Cap non-critical resolutions (configurable via --ai-max-warnings)
-        warnings_to_resolve = warnings[:args.ai_max_warnings]
+        # Deduplicate similar warnings before calling Groq
+        # Group by normalized reason to avoid 10 API calls for the same error type
+        warnings_non_lstm = [a for a in warnings if a['model'] != 'LSTM']
+        
+        # Build dedup map: group similar warnings
+        seen_reasons = {}
+        deduplicated_warnings = []
+        for a in warnings_non_lstm:
+            reason = a['reason']
+            # Normalize: strip line-specific details
+            norm_key = reason.split('(')[0].strip()  # e.g., "Large timing gap" without "(5.00s)"
+            if 'Timing gap cluster' in reason:
+                norm_key = 'timing_gap_cluster'
+            if 'auto-detected' in reason:
+                norm_key = reason.split('->')[1].strip()[:30] if '->' in reason else norm_key
+            
+            if norm_key not in seen_reasons:
+                seen_reasons[norm_key] = a
+                deduplicated_warnings.append(a)
+            # else: skip duplicate
+        
+        warnings_to_resolve = deduplicated_warnings[:args.ai_max_warnings]
         all_to_resolve = critical + warnings_to_resolve
         
         skipped = len(warnings) - len(warnings_to_resolve)
